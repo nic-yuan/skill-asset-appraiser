@@ -1,0 +1,43 @@
+{
+  "name": "skill-asset-appraiser",
+  "version": "1.1.0",
+  "description": "Appraises AI skills, agents and tools with a reproducible eight-dimension weighted model, returning a total score, a clear adopt-or-drop recommendation, and next actions.",
+  "author": {
+    "name": "espre",
+    "email": "356830175@qq.com"
+  },
+  "agents": ["./agents/skill-asset-appraiser.md"],
+  "expertType": "agent",
+  "agentName": "skill-asset-appraiser",
+  "skills": ["./skills/skill-appraisal"],
+  "displayName": {
+    "en": "Skill Appraiser",
+    "zh": "Skill 资产评估师"
+  },
+  "profession": {
+    "en": "AI Skill & Tool Appraisal Advisor",
+    "zh": "AI 技能资产评估顾问"
+  },
+  "displayDescription": {
+    "en": "Scores any AI skill or tool across eight weighted dimensions, returns a reproducible total with a clear adopt-or-drop call and concrete next actions.",
+    "zh": "用八维加权模型给 AI 技能逐项打分，输出可复算的综合分、明确的采纳或放弃建议，以及下一步行动。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "zh": "用八维模型给这个技能打分，告诉我要不要装",
+    "en": "Score this skill with the eight-dimension model and tell me whether to install it"
+  },
+  "plugin": "skill-asset-appraiser",
+  "tags": [
+    { "en": "Appraisal", "zh": "技能评估" },
+    { "en": "Tool Selection", "zh": "工具选型" },
+    { "en": "Decision", "zh": "决策参考" }
+  ],
+  "quickPrompts": [
+    { "en": "Score this skill with the eight-dimension model and tell me whether to install it", "zh": "用八维模型给这个技能打分，告诉我要不要装" },
+    { "en": "Compare these competing skills and recommend one to adopt", "zh": "对比这几个同类技能，给我一个选型结论" },
+    { "en": "Produce a standard appraisal report for this skill", "zh": "按标准模板出一份完整的技能评估报告" }
+  ],
+  "keywords": ["skill appraisal", "evaluation", "tool selection", "AI agent", "技能评估", "选型"]
+}

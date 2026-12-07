@@ -1,0 +1,41 @@
+{
+  "name": "daily-brief-writer",
+  "source": "https://github.com/example/daily-brief-writer",
+  "evaluated_at": "2026-12-07",
+  "perspective": "独立开发者 / 一人公司",
+  "dimensions": {
+    "effectiveness": {
+      "score": 6,
+      "basis": "作者自述「晨报耗时从 90 分钟降到 20 分钟」，无可复现基准",
+      "evidence": "self_claimed"
+    },
+    "utility": {
+      "score": 8,
+      "basis": "正好覆盖每天的信息汇总环节，可直接接入现有晨报流程"
+    },
+    "credibility": {
+      "score": 5,
+      "basis": "个人开发者，仓库 200 star，无机构背书"
+    },
+    "clarity": {
+      "score": 7,
+      "basis": "README 给出抓取→去重→摘要→排版四步，附配置样例"
+    },
+    "safety": {
+      "score": 8,
+      "basis": "仅读取 RSS 与本地文件，不申请凭证，无外发行为"
+    },
+    "feasibility": {
+      "score": 7,
+      "basis": "uv 一键安装，需要一个 LLM API Key，成本约每天 0.2 元"
+    },
+    "ecosystem": {
+      "score": 4,
+      "basis": "最近一次提交 5 个月前，无下游项目依赖"
+    },
+    "insight": {
+      "score": 6,
+      "basis": "「抓取与摘要分离 + 去重指纹」的做法可迁移到其他信息流"
+    }
+  }
+}
