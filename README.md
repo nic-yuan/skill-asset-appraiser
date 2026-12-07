@@ -6,6 +6,8 @@
 
 GitHub：<https://github.com/nic-yuan/skill-asset-appraiser>
 
+[![ci](https://github.com/nic-yuan/skill-asset-appraiser/actions/workflows/ci.yml/badge.svg)](https://github.com/nic-yuan/skill-asset-appraiser/actions/workflows/ci.yml)
+
 ```text
 八维 = 效果验证 25% + 对我的用处 25% + 权威性 10% + 机制清晰度 10%
       + 安全性 10% + 可落地性 10% + 生态潜力 5% + 设计启发 5%

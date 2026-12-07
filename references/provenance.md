@@ -8,6 +8,7 @@
 | 2026-10-28 | 平台驳回；定位到两处缺陷：工作流强制反问、脚本 `--help` 返回 1 | 同上 `.workbuddy\memory\2026-10-28.md` |
 | 2026-10-29 | 整改为 v1.1.0：删除强制反问、脚本四态、`find` 定位、降级模式、换头像；沙箱实测通过 | 同上 |
 | 2026-12-07 | 迁入 `C:\Skill` 并重写为 v2.0.0（DSH 技能形态 + 工程化） | `C:\Skill\skill-asset-appraiser\` |
+| 2026-12-07 | 发布到 GitHub（公开仓库，含 CI） | <https://github.com/nic-yuan/skill-asset-appraiser> |
 
 方法论出处：《Skill 分析评估框架 v1.0》（2026-06-07），原始文件在
 `C:\Work\30-技术资产\Skill研发方法论\Skill分析评估框架.md`（238 行，八维 + 权重 + 决策线 + 报告模板）。

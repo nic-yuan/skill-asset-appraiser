@@ -95,3 +95,4 @@ grade(6.5) -> "B"   decision(6.5) -> "可以关注，等更成熟或更匹配时
 - [x] `check-skills.ps1` 校验通过（目录名、frontmatter、description 长度）
 - [x] 原包 6 个文件完整归档到 `workbuddy-expert/`，内部相对路径未变
 - [x] 备份快照未改动
+- [x] 已发布 GitHub 公开仓库并跑通 CI（Ubuntu 22.04/24.04 + Windows，Python 3.9/3.13）
